@@ -1,7 +1,7 @@
 # Pinned to a QLever release, by tag and digest. This project's version
 # follows it (see "Versioning" in README.md), and
 # .github/workflows/check-qlever-image.yml opens a PR for each new release.
-FROM docker.io/adfreiburg/qlever:0.6.0@sha256:37d5ede193f1bffb6aebf734d15d2a4c2a3228ee102858b0c6c2e65c149a78ec
+FROM docker.io/adfreiburg/qlever:0.7.0@sha256:fb65a14a58af969dde7a1bcc2a225372735967f97573560d53a42ba73ca50c8a
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV PYTHONUNBUFFERED=1
